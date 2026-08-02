@@ -1,0 +1,8 @@
+{
+  "name": "矩阵求解线性方程组实验平台",
+  "description": "一个融合数学可视化与 AI 辅助学习的交互式实验平台，支持多种矩阵求解方法及几何可视化，旨在揭示线性方程组背后的数学逻辑。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
